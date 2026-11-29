@@ -4,11 +4,13 @@ Rencana Olahraga Fathin 2027
 - berkuda
 - tennis
   *padel
-  *squash
 - jalan kaki atau jogging
+ * alue-naga
  * shb
  * blang padang
  * gelanggang
+- senam 
+- yoga
 - gym
  * power gym
  * alorie
