@@ -6,3 +6,6 @@ Rencana Olahraga Fathin 2027
   *padel
   *squash
 - jalan kaki atau jogging
+-gym
+ * power gym
+ * alorie
